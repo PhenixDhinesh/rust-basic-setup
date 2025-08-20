@@ -1,4 +1,4 @@
-# spawn_window_poc_manual
+# Rust Basic Setup
 
 This is a basic Rust project, serving as a proof-of-concept for window spawning. Currently, it prints "Hello, world!".
 
